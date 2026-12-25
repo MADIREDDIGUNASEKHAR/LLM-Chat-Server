@@ -1,0 +1,21 @@
+{
+  "name": "llm-chat-server",
+  "version": "1.0.0",
+  "description": "Small Express API that sends chat messages to an LLM through OpenRouter",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Guna Sekhar Madireddi",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
